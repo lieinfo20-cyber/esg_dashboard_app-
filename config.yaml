@@ -1,0 +1,32 @@
+app:
+  title: ESG Live Dashboard
+  refresh_seconds: 120
+  currency: MAD
+  intensity_denominator_label: Production volume
+sources:
+  type: csv
+  base_path: data
+  files:
+    emissions: emissions.csv
+    energy: energy.csv
+    water: water.csv
+    waste: waste.csv
+    safety: h_and_s.csv
+    workforce: workforce.csv
+    governance: governance.csv
+    sites: sites.csv
+    electricity_costs: electricity_costs.csv
+alerts:
+  ghg_intensity_target: 0.25
+  trir_red_flag: 2.0
+  water_withdrawal_limit_m3: 100000
+  waste_recycle_min_pct: 50
+  solar_target_pct: 30.0
+solar_targets_by_site:
+  AGV1: 23.3
+  AGV2: 40.1
+  AGV3: 10.0
+  AGV4: 50.8
+  AGV5: 10.0
+  AGV04-2: 10.0
+  AGV05-2: 10.0
